@@ -1,0 +1,35 @@
+
+DAY 1 - DATA QUALITY REPORT
+Mutual Fund Analytics Project
+
+1. DATA INGESTION
+Successfully loaded all 10 provided datasets using Pandas.
+
+2. DATA QUALITY
+Total datasets: 10
+Total rows: 87,533
+Duplicate rows detected: 0
+Total missing cells: 12
+
+3. MISSING VALUES
+The Monthly SIP Inflows dataset contains
+12 missing values in yoy_growth_pct.
+These values require further investigation.
+No missing values were found in the other datasets.
+
+4. AMFI CODE VALIDATION
+Unique Fund Master codes: 40
+Unique NAV History codes: 40
+Missing Fund Master codes: 0
+Extra NAV codes: 0
+
+All Fund Master AMFI codes were found
+in the NAV History dataset.
+
+5. NAV DATE RANGE
+01-01-2024 to 31-12-2025
+
+6. CONCLUSION
+All 10 datasets were successfully loaded.
+Basic data quality and AMFI code validation
+were completed successfully.
