@@ -1,13 +1,13 @@
 Dataset,Rows,Columns,Missing Cells,Duplicate Rows
 01_fund_master.xlsx,40,15,0,0
 1788499985420-bb134abf-07_scheme_performance.csv.xlsx,40,19,0,0
-Axis_Bluechip_NAV.csv,3686,4,0,0
-hdfc_top_100_direct_nav.csv,3214,4,0,0
-ICICI_Bluechip_NAV.csv,3429,4,0,0
-Kotak_Bluechip_NAV.csv,3423,4,0,0
+Axis_Large_Cap_Regular_NAV.csv,4170,4,0,0
+HDFC_Top_100_Direct_NAV.csv,3422,4,0,0
+ICICI_Bluechip_Regular_NAV.csv,4553,4,0,0
+Kotak_Large_Cap_Regular_NAV.csv,3911,4,0,0
 nav_history (1).csv,46000,3,0,0
-Nippon_Large_Cap_NAV.csv,3420,4,0,0
-SBI_Bluechip_NAV.csv,3357,4,0,0
+Nippon_Large_Cap_Regular_NAV.csv,4748,4,0,0
+SBI_Bluechip_Regular_NAV.csv,5075,4,0,0
 _aum_by_fund_house (2).xlsx,90,5,0,0
 _benchmark_indices (2).csv.xlsx,8050,3,0,0
 _category_inflows.csv.xlsx,144,3,0,0

@@ -126,9 +126,16 @@ print("\n" + "=" * 50)
 print("FUND MASTER EXPLORATION")
 print("=" * 50)
 
+
+
+# FUND MASTER EXPLORATION
+
+fund_master = pd.read_excel("data/raw/01_fund_master.xlsx")
+
+print("\n========== FUND MASTER EXPLORATION ==========")
+
 print("\n1. UNIQUE FUND HOUSES:")
 print(fund_master["fund_house"].unique())
-print("Total:", fund_master["fund_house"].nunique())
 
 print("\n2. UNIQUE CATEGORIES:")
 print(fund_master["category"].unique())
@@ -136,87 +143,16 @@ print(fund_master["category"].unique())
 print("\n3. UNIQUE SUB-CATEGORIES:")
 print(fund_master["sub_category"].unique())
 
-print("\n4. UNIQUE RISK CATEGORIES:")
+print("\n4. RISK GRADES:")
 print(fund_master["risk_category"].unique())
 
-print("\n5. SCHEME PLAN DISTRIBUTION:")
+print("\n5. PLAN DISTRIBUTION:")
 print(fund_master["plan"].value_counts())
 
-print("\n6. AMFI CODE INFORMATION:")
-print("Total scheme records:", len(fund_master))
+print("\n6. FUND HOUSE DISTRIBUTION:")
+print(fund_master["fund_house"].value_counts())
+
+print("\n7. AMFI CODE SUMMARY:")
+print("Total rows:", len(fund_master))
 print("Unique AMFI codes:", fund_master["amfi_code"].nunique())
 print("Duplicate AMFI codes:", fund_master["amfi_code"].duplicated().sum())
-
-print("\n7. FUND HOUSE SCHEME COUNTS:")
-print(fund_master["fund_house"].value_counts())
-
-print("\nFUND MASTER EXPLORATION COMPLETED!")
-
-
-# FUND MASTER EXPLORATION
-
-import pandas as pd
-
-fund_master = pd.read_excel("data/raw/01_fund_master.xlsx")
-
-print("\nFUND MASTER EXPLORATION")
-
-print("\nUnique Fund Houses:")
-print(fund_master["fund_house"].unique())
-print("Total:", fund_master["fund_house"].nunique())
-
-print("\nCategories:")
-print(fund_master["category"].unique())
-
-print("\nSub-categories:")
-print(fund_master["sub_category"].unique())
-
-print("\nRisk Categories:")
-print(fund_master["risk_category"].unique())
-
-print("\nPlan Distribution:")
-print(fund_master["plan"].value_counts())
-
-print("\nAMFI Code Analysis:")
-print("Total records:", len(fund_master))
-print("Unique codes:", fund_master["amfi_code"].nunique())
-print("Duplicate codes:", fund_master["amfi_code"].duplicated().sum())
-
-print("\nSchemes per Fund House:")
-print(fund_master["fund_house"].value_counts())
-
-
-# =====================================
-# FUND MASTER EXPLORATION
-# =====================================
-
-fund_master = pd.read_excel("data/raw/01_fund_master.xlsx")
-
-print("\n========== FUND MASTER EXPLORATION ==========")
-
-print("\nUnique Fund Houses:")
-print(fund_master["fund_house"].unique())
-print("Total:", fund_master["fund_house"].nunique())
-
-print("\nCategories:")
-print(fund_master["category"].unique())
-
-print("\nSub-categories:")
-print(fund_master["sub_category"].unique())
-
-print("\nRisk Categories:")
-print(fund_master["risk_category"].unique())
-
-print("\nPlan Distribution:")
-print(fund_master["plan"].value_counts())
-
-print("\nAMFI Code Analysis:")
-print("Total records:", len(fund_master))
-print("Unique codes:", fund_master["amfi_code"].nunique())
-print("Duplicate codes:", fund_master["amfi_code"].duplicated().sum())
-
-print("\nSchemes per Fund House:")
-print(fund_master["fund_house"].value_counts())
-
-print("\n========== EXPLORATION COMPLETED ==========")
-

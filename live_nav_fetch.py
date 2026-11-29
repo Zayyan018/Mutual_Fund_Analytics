@@ -5,12 +5,12 @@ from pathlib import Path
 
 # Mutual fund scheme codes
 schemes = {
-    "HDFC_Top_100_Direct": 125497,
-    "SBI_Bluechip": 119551,
-    "ICICI_Bluechip": 120503,
-    "Nippon_Large_Cap": 118632,
-    "Axis_Bluechip": 119092,
-    "Kotak_Bluechip": 120841
+    "HDFC_Top_100_Direct": 119018,
+    "SBI_Bluechip_Regular": 103504,
+    "ICICI_Bluechip_Regular": 108466,
+    "Nippon_Large_Cap_Regular": 106235,
+    "Axis_Large_Cap_Regular": 112277,
+    "Kotak_Large_Cap_Regular": 114458
 }
 
 output_folder = Path("data/raw")

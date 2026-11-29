@@ -33,3 +33,32 @@ in the NAV History dataset.
 All 10 datasets were successfully loaded.
 Basic data quality and AMFI code validation
 were completed successfully.
+
+7. LIVE NAV API INGESTION
+
+Successfully downloaded NAV data for 6 mutual fund schemes
+from MFAPI.
+
+Scheme codes used:
+HDFC Large Cap Direct: 119018
+SBI Large Cap Regular: 103504
+ICICI Prudential Large Cap Regular: 108466
+Nippon India Large Cap Regular: 106235
+Axis Large Cap Regular: 112277
+Kotak Large Cap Regular: 114458
+
+Total live NAV records downloaded: 25,879
+
+8. LIVE NAV CODE VALIDATION
+
+All 6 live API scheme codes were not found in the
+provided Fund Master dataset.
+
+The live API scheme codes and supplied dataset AMFI
+codes use different mappings.
+
+The original Fund Master and historical NAV validation
+remains successful, with all 40 codes matching.
+
+Live API NAV data is therefore maintained separately
+from the supplied historical datasets.
